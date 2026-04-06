@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dewa Kunci | Professional Locksmith</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#0c0c0c;
+color:#eee;
+line-height:1.7;
+}
+
+/* HEADER */
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:22px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.7);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+
+.logo{
+font-family:'Playfair Display',serif;
+font-size:26px;
+letter-spacing:2px;
+color:#d4af37;
+}
+
+nav a{
+color:#ccc;
+text-decoration:none;
+margin-left:30px;
+font-size:14px;
+letter-spacing:1px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#d4af37;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:url('foto-usaha-depan.jpg') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+position:relative;
+}
+
+.hero::after{
+content:'';
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.75);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+max-width:800px;
+padding:20px;
+animation:fadeIn 1.5s ease;
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:48px;
+color:#d4af37;
+margin-bottom:20px;
+}
+
+.hero p{
+color:#ccc;
+font-size:16px;
+margin-bottom:35px;
+}
+
+.btn{
+padding:14px 40px;
+background:transparent;
+border:1px solid #d4af37;
+color:#d4af37;
+text-decoration:none;
+letter-spacing:1px;
+font-size:14px;
+transition:0.4s;
+}
+
+.btn:hover{
+background:#d4af37;
+color:#000;
+}
+
+/* SECTION */
+section{
+padding:120px 8%;
+}
+
+.section-title{
+text-align:center;
+font-family:'Playfair Display',serif;
+font-size:34px;
+color:#d4af37;
+margin-bottom:60px;
+}
+
+/* ABOUT */
+.about{
+max-width:800px;
+margin:auto;
+text-align:center;
+color:#bbb;
+}
+
+/* GALLERY */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.gallery img{
+width:100%;
+border-radius:8px;
+transition:0.5s;
+filter:brightness(85%);
+}
+
+.gallery img:hover{
+filter:brightness(100%);
+transform:scale(1.03);
+}
+
+/* VIDEO */
+video{
+width:100%;
+max-width:800px;
+display:block;
+margin:auto;
+border-radius:10px;
+}
+
+/* CONTACT */
+.contact{
+max-width:800px;
+margin:auto;
+text-align:center;
+color:#bbb;
+}
+
+.contact p{
+margin-bottom:10px;
+}
+
+iframe{
+margin-top:25px;
+border-radius:10px;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:30px;
+font-size:13px;
+background:#000;
+color:#777;
+letter-spacing:1px;
+}
+
+/* WA FLOAT BUTTON */
+.wa-float{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+width:60px;
+height:60px;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+box-shadow:0 6px 20px rgba(0,0,0,0.4);
+transition:0.3s;
+animation:waBounce 2s infinite;
+}
+
+.wa-float img{
+width:32px;
+}
+
+.wa-float:hover{
+transform:scale(1.1);
+}
+
+/* ANIMATION */
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(30px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes waBounce{
+0%{transform:translateY(0);}
+50%{transform:translateY(-6px);}
+100%{transform:translateY(0);}
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:32px;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">DEWA KUNCI</div>
+<nav>
+<a href="#about">Tentang</a>
+<a href="#gallery">Galeri</a>
+<a href="#contact">Kontak</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Professional Locksmith Service</h1>
+<p>Spesialis Duplikat Kunci Mobil, Motor & Program Remote Keyless dengan Teknologi Modern dan Profesional.</p>
+
+<a href="https://wa.me/6283141252462?text=Halo%20Dewa%20Kunci,%20saya%20ingin%20bertanya%20tentang%20duplikat%20kunci"
+target="_blank"
+class="btn">HUBUNGI SEKARANG</a>
+
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">Tentang Dewa Kunci</h2>
+<div class="about">
+<p>Dewa Kunci adalah spesialis duplikat dan program remote mobil serta keyless motor.</p>
+<br>
+<p><strong>Owner:</strong> Dede Wahyudi</p>
+<p><strong>Jam Operasional:</strong> 08.30 - 18.00</p>
+<p><strong>Alamat:</strong> Prapatan Solong Desa Tiparraya, Kecamatan Jambe, Kabupaten Tangerang</p>
+</div>
+</section>
+
+<section id="gallery">
+<h2 class="section-title">Galeri Usaha</h2>
+<div class="gallery">
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+<img src="foto4.jpg">
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Video Usaha</h2>
+<video controls>
+<source src="video-usaha.mp4" type="video/mp4">
+</video>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Kontak</h2>
+<div class="contact">
+<p><strong>WhatsApp:</strong> 0831-4125-2462</p>
+<p><strong>Email:</strong> emailanda@gmail.com</p>
+
+<iframe 
+src="https://www.google.com/maps?q=-6.000000,106.000000&output=embed"
+width="100%" height="250" style="border:0;" allowfullscreen="">
+</iframe>
+
+</div>
+</section>
+
+<footer>
+© 2026 DEWA KUNCI • PROFESSIONAL LOCKSMITH
+</footer>
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a href="https://wa.me/6283141252462?text=Halo%20Dewa%20Kunci,%20saya%20ingin%20bertanya"
+target="_blank"
+class="wa-float">
+<img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+</a>
+
+</body>
+</html>
